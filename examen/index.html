@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selección de puestos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Selección de puestos</h1>
+        <p class="distancia">HAY UNA DISTANCIA DE 7 METRO ENTRE LOS PUESTOS</p>
+
+        <div class="leyenda">
+            <div><span class="color disponible"></span> Disponible</div>
+            <div><span class="color seleccionado"></span> Seleccionada</div>
+            <div><span class="color ocupado"></span> Ocupada</div>
+            
+        </div>
+
+        <div id="sala" class="sala"></div>
+
+        <div class="resumen">
+            <h2>Puestos seleccionados</h2>
+            <div id="seleccionados" class="lista"></div>
+            <p class="total">Total seleccionados: <span id="total">0</span> / 6</p>
+            <button id="comprar">COMPRAR SILLAS</button>
+        </div>
+        
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>

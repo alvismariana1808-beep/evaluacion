@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    padding: 25px;
+    color: #333;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.distancia {
+    text-align: center;
+    color: #666;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.leyenda {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.leyenda div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.color {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.disponible { background: #37d34a; }
+.seleccionado { background: #20a9df; }
+.ocupado { background: #c05cc8; }
+.bar { background: #555b8a; }
+
+.sala {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 8px;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.silla {
+    border: none;
+    border-radius: 5px;
+    height: 42px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #126b1d;
+    transition: transform .15s, opacity .15s;
+}
+
+.silla.disponible {
+    background: #37d34a;
+}
+
+.silla.seleccionado {
+    background: #20a9df;
+    color: white;
+}
+
+.silla.ocupado {
+    background: #c05cc8;
+    color: white;
+    cursor: not-allowed;
+}
+
+.silla.bar {
+    background: #555b8a;
+    color: white;
+    cursor: not-allowed;
+}
+
+.silla:not(.ocupado):not(.bar):hover {
+    transform: scale(1.08);
+}
+
+.resumen {
+    max-width: 500px;
+    margin: auto;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.resumen h2 {
+    margin-bottom: 15px;
+}
+
+.lista {
+    min-height: 35px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.total {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+#comprar {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #08aeea;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#comprar:hover {
+    background: #078fc0;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    .contenedor {
+        padding: 15px 8px;
+    }
+
+    .sala {
+        grid-template-columns: repeat(8, 1fr);
+        gap: 5px;
+    }
+
+    .silla {
+        height: 35px;
+        font-size: 10px;
+    }
+
+    .leyenda {
+        gap: 10px;
+    }
+}
